@@ -1,0 +1,6 @@
+biomass-model-input v1
+built: 2026-12-11 13:56
+commit: 2513b08
+inputs: gz-datasets biomass v1, pm-stations v1, spatial-folds v1; yearly-modis v1, yearly-weather v1, yearly-bare-dry v1-screen
+locked fold_50km: 2
+train rows: 13797, test rows: 3539, ALAGAC rows: 4397, features: 70
