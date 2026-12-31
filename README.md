@@ -1,4 +1,4 @@
-# Greenzun Labs — Pasture Biomass Model (Mongolia)
+# Pasture Biomass Model for Mongolia
 
 Predicts pasture biomass (kg/ha, air-dry) at unsurveyed locations/years from satellite and
 weather features only — no field data from the target year or area. Validated with a strict
